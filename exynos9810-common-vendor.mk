@@ -107,6 +107,8 @@ PRODUCT_PACKAGES += \
     vulkan.mali \
     libIDDQD_core \
     libIDDQD_interface \
+    libIrisLibrary_preview \
+    libIrisTlc \
     libMcClient \
     libOpenCv.camera.samsung \
     libSEF.quram \
